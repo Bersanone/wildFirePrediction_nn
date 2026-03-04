@@ -1,1 +1,0 @@
-# wildFirePrediction_nn
